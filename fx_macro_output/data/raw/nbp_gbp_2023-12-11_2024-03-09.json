@@ -1,0 +1,317 @@
+{
+  "table": "A",
+  "currency": "funt szterling",
+  "code": "GBP",
+  "rates": [
+    {
+      "no": "239/A/NBP/2023",
+      "effectiveDate": "2023-12-11",
+      "mid": 5.0567
+    },
+    {
+      "no": "240/A/NBP/2023",
+      "effectiveDate": "2023-12-12",
+      "mid": 5.0516
+    },
+    {
+      "no": "241/A/NBP/2023",
+      "effectiveDate": "2023-12-13",
+      "mid": 5.0289
+    },
+    {
+      "no": "242/A/NBP/2023",
+      "effectiveDate": "2023-12-14",
+      "mid": 5.0015
+    },
+    {
+      "no": "243/A/NBP/2023",
+      "effectiveDate": "2023-12-15",
+      "mid": 5.024
+    },
+    {
+      "no": "244/A/NBP/2023",
+      "effectiveDate": "2023-12-18",
+      "mid": 5.0196
+    },
+    {
+      "no": "245/A/NBP/2023",
+      "effectiveDate": "2023-12-19",
+      "mid": 5.0283
+    },
+    {
+      "no": "246/A/NBP/2023",
+      "effectiveDate": "2023-12-20",
+      "mid": 5.0117
+    },
+    {
+      "no": "247/A/NBP/2023",
+      "effectiveDate": "2023-12-21",
+      "mid": 5.0077
+    },
+    {
+      "no": "248/A/NBP/2023",
+      "effectiveDate": "2023-12-22",
+      "mid": 4.9905
+    },
+    {
+      "no": "249/A/NBP/2023",
+      "effectiveDate": "2023-12-27",
+      "mid": 4.9834
+    },
+    {
+      "no": "250/A/NBP/2023",
+      "effectiveDate": "2023-12-28",
+      "mid": 4.9887
+    },
+    {
+      "no": "251/A/NBP/2023",
+      "effectiveDate": "2023-12-29",
+      "mid": 4.9997
+    },
+    {
+      "no": "001/A/NBP/2024",
+      "effectiveDate": "2024-01-02",
+      "mid": 5.0152
+    },
+    {
+      "no": "002/A/NBP/2024",
+      "effectiveDate": "2024-01-03",
+      "mid": 5.0397
+    },
+    {
+      "no": "003/A/NBP/2024",
+      "effectiveDate": "2024-01-04",
+      "mid": 5.0481
+    },
+    {
+      "no": "004/A/NBP/2024",
+      "effectiveDate": "2024-01-05",
+      "mid": 5.044
+    },
+    {
+      "no": "005/A/NBP/2024",
+      "effectiveDate": "2024-01-08",
+      "mid": 5.0543
+    },
+    {
+      "no": "006/A/NBP/2024",
+      "effectiveDate": "2024-01-09",
+      "mid": 5.0446
+    },
+    {
+      "no": "007/A/NBP/2024",
+      "effectiveDate": "2024-01-10",
+      "mid": 5.0466
+    },
+    {
+      "no": "008/A/NBP/2024",
+      "effectiveDate": "2024-01-11",
+      "mid": 5.0549
+    },
+    {
+      "no": "009/A/NBP/2024",
+      "effectiveDate": "2024-01-12",
+      "mid": 5.0688
+    },
+    {
+      "no": "010/A/NBP/2024",
+      "effectiveDate": "2024-01-15",
+      "mid": 5.0861
+    },
+    {
+      "no": "011/A/NBP/2024",
+      "effectiveDate": "2024-01-16",
+      "mid": 5.1027
+    },
+    {
+      "no": "012/A/NBP/2024",
+      "effectiveDate": "2024-01-17",
+      "mid": 5.1274
+    },
+    {
+      "no": "013/A/NBP/2024",
+      "effectiveDate": "2024-01-18",
+      "mid": 5.1253
+    },
+    {
+      "no": "014/A/NBP/2024",
+      "effectiveDate": "2024-01-19",
+      "mid": 5.1103
+    },
+    {
+      "no": "015/A/NBP/2024",
+      "effectiveDate": "2024-01-22",
+      "mid": 5.0784
+    },
+    {
+      "no": "016/A/NBP/2024",
+      "effectiveDate": "2024-01-23",
+      "mid": 5.1084
+    },
+    {
+      "no": "017/A/NBP/2024",
+      "effectiveDate": "2024-01-24",
+      "mid": 5.1223
+    },
+    {
+      "no": "018/A/NBP/2024",
+      "effectiveDate": "2024-01-25",
+      "mid": 5.1148
+    },
+    {
+      "no": "019/A/NBP/2024",
+      "effectiveDate": "2024-01-26",
+      "mid": 5.1357
+    },
+    {
+      "no": "020/A/NBP/2024",
+      "effectiveDate": "2024-01-29",
+      "mid": 5.123
+    },
+    {
+      "no": "021/A/NBP/2024",
+      "effectiveDate": "2024-01-30",
+      "mid": 5.1106
+    },
+    {
+      "no": "022/A/NBP/2024",
+      "effectiveDate": "2024-01-31",
+      "mid": 5.0848
+    },
+    {
+      "no": "023/A/NBP/2024",
+      "effectiveDate": "2024-02-01",
+      "mid": 5.0688
+    },
+    {
+      "no": "024/A/NBP/2024",
+      "effectiveDate": "2024-02-02",
+      "mid": 5.0572
+    },
+    {
+      "no": "025/A/NBP/2024",
+      "effectiveDate": "2024-02-05",
+      "mid": 5.0712
+    },
+    {
+      "no": "026/A/NBP/2024",
+      "effectiveDate": "2024-02-06",
+      "mid": 5.0777
+    },
+    {
+      "no": "027/A/NBP/2024",
+      "effectiveDate": "2024-02-07",
+      "mid": 5.099
+    },
+    {
+      "no": "028/A/NBP/2024",
+      "effectiveDate": "2024-02-08",
+      "mid": 5.0892
+    },
+    {
+      "no": "029/A/NBP/2024",
+      "effectiveDate": "2024-02-09",
+      "mid": 5.0559
+    },
+    {
+      "no": "030/A/NBP/2024",
+      "effectiveDate": "2024-02-12",
+      "mid": 5.0721
+    },
+    {
+      "no": "031/A/NBP/2024",
+      "effectiveDate": "2024-02-13",
+      "mid": 5.0786
+    },
+    {
+      "no": "032/A/NBP/2024",
+      "effectiveDate": "2024-02-14",
+      "mid": 5.0902
+    },
+    {
+      "no": "033/A/NBP/2024",
+      "effectiveDate": "2024-02-15",
+      "mid": 5.084
+    },
+    {
+      "no": "034/A/NBP/2024",
+      "effectiveDate": "2024-02-16",
+      "mid": 5.0753
+    },
+    {
+      "no": "035/A/NBP/2024",
+      "effectiveDate": "2024-02-19",
+      "mid": 5.0796
+    },
+    {
+      "no": "036/A/NBP/2024",
+      "effectiveDate": "2024-02-20",
+      "mid": 5.0407
+    },
+    {
+      "no": "037/A/NBP/2024",
+      "effectiveDate": "2024-02-21",
+      "mid": 5.0406
+    },
+    {
+      "no": "038/A/NBP/2024",
+      "effectiveDate": "2024-02-22",
+      "mid": 5.0454
+    },
+    {
+      "no": "039/A/NBP/2024",
+      "effectiveDate": "2024-02-23",
+      "mid": 5.0691
+    },
+    {
+      "no": "040/A/NBP/2024",
+      "effectiveDate": "2024-02-26",
+      "mid": 5.0435
+    },
+    {
+      "no": "041/A/NBP/2024",
+      "effectiveDate": "2024-02-27",
+      "mid": 5.0353
+    },
+    {
+      "no": "042/A/NBP/2024",
+      "effectiveDate": "2024-02-28",
+      "mid": 5.0404
+    },
+    {
+      "no": "043/A/NBP/2024",
+      "effectiveDate": "2024-02-29",
+      "mid": 5.042
+    },
+    {
+      "no": "044/A/NBP/2024",
+      "effectiveDate": "2024-03-01",
+      "mid": 5.0413
+    },
+    {
+      "no": "045/A/NBP/2024",
+      "effectiveDate": "2024-03-04",
+      "mid": 5.048
+    },
+    {
+      "no": "046/A/NBP/2024",
+      "effectiveDate": "2024-03-05",
+      "mid": 5.0535
+    },
+    {
+      "no": "047/A/NBP/2024",
+      "effectiveDate": "2024-03-06",
+      "mid": 5.0452
+    },
+    {
+      "no": "048/A/NBP/2024",
+      "effectiveDate": "2024-03-07",
+      "mid": 5.0336
+    },
+    {
+      "no": "049/A/NBP/2024",
+      "effectiveDate": "2024-03-08",
+      "mid": 5.0536
+    }
+  ]
+}

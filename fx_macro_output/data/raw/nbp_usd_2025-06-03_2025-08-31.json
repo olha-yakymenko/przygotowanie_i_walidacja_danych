@@ -1,0 +1,317 @@
+{
+  "table": "A",
+  "currency": "dolar amerykański",
+  "code": "USD",
+  "rates": [
+    {
+      "no": "106/A/NBP/2025",
+      "effectiveDate": "2025-06-03",
+      "mid": 3.7437
+    },
+    {
+      "no": "107/A/NBP/2025",
+      "effectiveDate": "2025-06-04",
+      "mid": 3.7525
+    },
+    {
+      "no": "108/A/NBP/2025",
+      "effectiveDate": "2025-06-05",
+      "mid": 3.7495
+    },
+    {
+      "no": "109/A/NBP/2025",
+      "effectiveDate": "2025-06-06",
+      "mid": 3.7565
+    },
+    {
+      "no": "110/A/NBP/2025",
+      "effectiveDate": "2025-06-09",
+      "mid": 3.7427
+    },
+    {
+      "no": "111/A/NBP/2025",
+      "effectiveDate": "2025-06-10",
+      "mid": 3.7352
+    },
+    {
+      "no": "112/A/NBP/2025",
+      "effectiveDate": "2025-06-11",
+      "mid": 3.7306
+    },
+    {
+      "no": "113/A/NBP/2025",
+      "effectiveDate": "2025-06-12",
+      "mid": 3.6929
+    },
+    {
+      "no": "114/A/NBP/2025",
+      "effectiveDate": "2025-06-13",
+      "mid": 3.7056
+    },
+    {
+      "no": "115/A/NBP/2025",
+      "effectiveDate": "2025-06-16",
+      "mid": 3.6804
+    },
+    {
+      "no": "116/A/NBP/2025",
+      "effectiveDate": "2025-06-17",
+      "mid": 3.7005
+    },
+    {
+      "no": "117/A/NBP/2025",
+      "effectiveDate": "2025-06-18",
+      "mid": 3.7137
+    },
+    {
+      "no": "118/A/NBP/2025",
+      "effectiveDate": "2025-06-20",
+      "mid": 3.7067
+    },
+    {
+      "no": "119/A/NBP/2025",
+      "effectiveDate": "2025-06-23",
+      "mid": 3.7212
+    },
+    {
+      "no": "120/A/NBP/2025",
+      "effectiveDate": "2025-06-24",
+      "mid": 3.6753
+    },
+    {
+      "no": "121/A/NBP/2025",
+      "effectiveDate": "2025-06-25",
+      "mid": 3.659
+    },
+    {
+      "no": "122/A/NBP/2025",
+      "effectiveDate": "2025-06-26",
+      "mid": 3.6222
+    },
+    {
+      "no": "123/A/NBP/2025",
+      "effectiveDate": "2025-06-27",
+      "mid": 3.6177
+    },
+    {
+      "no": "124/A/NBP/2025",
+      "effectiveDate": "2025-06-30",
+      "mid": 3.6164
+    },
+    {
+      "no": "125/A/NBP/2025",
+      "effectiveDate": "2025-07-01",
+      "mid": 3.593
+    },
+    {
+      "no": "126/A/NBP/2025",
+      "effectiveDate": "2025-07-02",
+      "mid": 3.609
+    },
+    {
+      "no": "127/A/NBP/2025",
+      "effectiveDate": "2025-07-03",
+      "mid": 3.6137
+    },
+    {
+      "no": "128/A/NBP/2025",
+      "effectiveDate": "2025-07-04",
+      "mid": 3.6108
+    },
+    {
+      "no": "129/A/NBP/2025",
+      "effectiveDate": "2025-07-07",
+      "mid": 3.6269
+    },
+    {
+      "no": "130/A/NBP/2025",
+      "effectiveDate": "2025-07-08",
+      "mid": 3.6135
+    },
+    {
+      "no": "131/A/NBP/2025",
+      "effectiveDate": "2025-07-09",
+      "mid": 3.6198
+    },
+    {
+      "no": "132/A/NBP/2025",
+      "effectiveDate": "2025-07-10",
+      "mid": 3.6209
+    },
+    {
+      "no": "133/A/NBP/2025",
+      "effectiveDate": "2025-07-11",
+      "mid": 3.6432
+    },
+    {
+      "no": "134/A/NBP/2025",
+      "effectiveDate": "2025-07-14",
+      "mid": 3.6475
+    },
+    {
+      "no": "135/A/NBP/2025",
+      "effectiveDate": "2025-07-15",
+      "mid": 3.6396
+    },
+    {
+      "no": "136/A/NBP/2025",
+      "effectiveDate": "2025-07-16",
+      "mid": 3.6631
+    },
+    {
+      "no": "137/A/NBP/2025",
+      "effectiveDate": "2025-07-17",
+      "mid": 3.6686
+    },
+    {
+      "no": "138/A/NBP/2025",
+      "effectiveDate": "2025-07-18",
+      "mid": 3.6535
+    },
+    {
+      "no": "139/A/NBP/2025",
+      "effectiveDate": "2025-07-21",
+      "mid": 3.6455
+    },
+    {
+      "no": "140/A/NBP/2025",
+      "effectiveDate": "2025-07-22",
+      "mid": 3.6353
+    },
+    {
+      "no": "141/A/NBP/2025",
+      "effectiveDate": "2025-07-23",
+      "mid": 3.626
+    },
+    {
+      "no": "142/A/NBP/2025",
+      "effectiveDate": "2025-07-24",
+      "mid": 3.6158
+    },
+    {
+      "no": "143/A/NBP/2025",
+      "effectiveDate": "2025-07-25",
+      "mid": 3.6228
+    },
+    {
+      "no": "144/A/NBP/2025",
+      "effectiveDate": "2025-07-28",
+      "mid": 3.6446
+    },
+    {
+      "no": "145/A/NBP/2025",
+      "effectiveDate": "2025-07-29",
+      "mid": 3.6941
+    },
+    {
+      "no": "146/A/NBP/2025",
+      "effectiveDate": "2025-07-30",
+      "mid": 3.6981
+    },
+    {
+      "no": "147/A/NBP/2025",
+      "effectiveDate": "2025-07-31",
+      "mid": 3.7257
+    },
+    {
+      "no": "148/A/NBP/2025",
+      "effectiveDate": "2025-08-01",
+      "mid": 3.7536
+    },
+    {
+      "no": "149/A/NBP/2025",
+      "effectiveDate": "2025-08-04",
+      "mid": 3.6977
+    },
+    {
+      "no": "150/A/NBP/2025",
+      "effectiveDate": "2025-08-05",
+      "mid": 3.7066
+    },
+    {
+      "no": "151/A/NBP/2025",
+      "effectiveDate": "2025-08-06",
+      "mid": 3.6994
+    },
+    {
+      "no": "152/A/NBP/2025",
+      "effectiveDate": "2025-08-07",
+      "mid": 3.6477
+    },
+    {
+      "no": "153/A/NBP/2025",
+      "effectiveDate": "2025-08-08",
+      "mid": 3.6577
+    },
+    {
+      "no": "154/A/NBP/2025",
+      "effectiveDate": "2025-08-11",
+      "mid": 3.6495
+    },
+    {
+      "no": "155/A/NBP/2025",
+      "effectiveDate": "2025-08-12",
+      "mid": 3.6702
+    },
+    {
+      "no": "156/A/NBP/2025",
+      "effectiveDate": "2025-08-13",
+      "mid": 3.6353
+    },
+    {
+      "no": "157/A/NBP/2025",
+      "effectiveDate": "2025-08-14",
+      "mid": 3.6542
+    },
+    {
+      "no": "158/A/NBP/2025",
+      "effectiveDate": "2025-08-18",
+      "mid": 3.6434
+    },
+    {
+      "no": "159/A/NBP/2025",
+      "effectiveDate": "2025-08-19",
+      "mid": 3.6332
+    },
+    {
+      "no": "160/A/NBP/2025",
+      "effectiveDate": "2025-08-20",
+      "mid": 3.654
+    },
+    {
+      "no": "161/A/NBP/2025",
+      "effectiveDate": "2025-08-21",
+      "mid": 3.6483
+    },
+    {
+      "no": "162/A/NBP/2025",
+      "effectiveDate": "2025-08-22",
+      "mid": 3.6786
+    },
+    {
+      "no": "163/A/NBP/2025",
+      "effectiveDate": "2025-08-25",
+      "mid": 3.6421
+    },
+    {
+      "no": "164/A/NBP/2025",
+      "effectiveDate": "2025-08-26",
+      "mid": 3.6716
+    },
+    {
+      "no": "165/A/NBP/2025",
+      "effectiveDate": "2025-08-27",
+      "mid": 3.6793
+    },
+    {
+      "no": "166/A/NBP/2025",
+      "effectiveDate": "2025-08-28",
+      "mid": 3.6658
+    },
+    {
+      "no": "167/A/NBP/2025",
+      "effectiveDate": "2025-08-29",
+      "mid": 3.6559
+    }
+  ]
+}

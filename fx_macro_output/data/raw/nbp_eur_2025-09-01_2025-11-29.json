@@ -1,0 +1,327 @@
+{
+  "table": "A",
+  "currency": "euro",
+  "code": "EUR",
+  "rates": [
+    {
+      "no": "168/A/NBP/2025",
+      "effectiveDate": "2025-09-01",
+      "mid": 4.2574
+    },
+    {
+      "no": "169/A/NBP/2025",
+      "effectiveDate": "2025-09-02",
+      "mid": 4.2651
+    },
+    {
+      "no": "170/A/NBP/2025",
+      "effectiveDate": "2025-09-03",
+      "mid": 4.2589
+    },
+    {
+      "no": "171/A/NBP/2025",
+      "effectiveDate": "2025-09-04",
+      "mid": 4.2553
+    },
+    {
+      "no": "172/A/NBP/2025",
+      "effectiveDate": "2025-09-05",
+      "mid": 4.2476
+    },
+    {
+      "no": "173/A/NBP/2025",
+      "effectiveDate": "2025-09-08",
+      "mid": 4.2484
+    },
+    {
+      "no": "174/A/NBP/2025",
+      "effectiveDate": "2025-09-09",
+      "mid": 4.254
+    },
+    {
+      "no": "175/A/NBP/2025",
+      "effectiveDate": "2025-09-10",
+      "mid": 4.2604
+    },
+    {
+      "no": "176/A/NBP/2025",
+      "effectiveDate": "2025-09-11",
+      "mid": 4.2626
+    },
+    {
+      "no": "177/A/NBP/2025",
+      "effectiveDate": "2025-09-12",
+      "mid": 4.2593
+    },
+    {
+      "no": "178/A/NBP/2025",
+      "effectiveDate": "2025-09-15",
+      "mid": 4.2476
+    },
+    {
+      "no": "179/A/NBP/2025",
+      "effectiveDate": "2025-09-16",
+      "mid": 4.2504
+    },
+    {
+      "no": "180/A/NBP/2025",
+      "effectiveDate": "2025-09-17",
+      "mid": 4.2559
+    },
+    {
+      "no": "181/A/NBP/2025",
+      "effectiveDate": "2025-09-18",
+      "mid": 4.2564
+    },
+    {
+      "no": "182/A/NBP/2025",
+      "effectiveDate": "2025-09-19",
+      "mid": 4.2666
+    },
+    {
+      "no": "183/A/NBP/2025",
+      "effectiveDate": "2025-09-22",
+      "mid": 4.2645
+    },
+    {
+      "no": "184/A/NBP/2025",
+      "effectiveDate": "2025-09-23",
+      "mid": 4.2552
+    },
+    {
+      "no": "185/A/NBP/2025",
+      "effectiveDate": "2025-09-24",
+      "mid": 4.2676
+    },
+    {
+      "no": "186/A/NBP/2025",
+      "effectiveDate": "2025-09-25",
+      "mid": 4.2619
+    },
+    {
+      "no": "187/A/NBP/2025",
+      "effectiveDate": "2025-09-26",
+      "mid": 4.2668
+    },
+    {
+      "no": "188/A/NBP/2025",
+      "effectiveDate": "2025-09-29",
+      "mid": 4.2688
+    },
+    {
+      "no": "189/A/NBP/2025",
+      "effectiveDate": "2025-09-30",
+      "mid": 4.2692
+    },
+    {
+      "no": "190/A/NBP/2025",
+      "effectiveDate": "2025-10-01",
+      "mid": 4.2586
+    },
+    {
+      "no": "191/A/NBP/2025",
+      "effectiveDate": "2025-10-02",
+      "mid": 4.256
+    },
+    {
+      "no": "192/A/NBP/2025",
+      "effectiveDate": "2025-10-03",
+      "mid": 4.2559
+    },
+    {
+      "no": "193/A/NBP/2025",
+      "effectiveDate": "2025-10-06",
+      "mid": 4.2521
+    },
+    {
+      "no": "194/A/NBP/2025",
+      "effectiveDate": "2025-10-07",
+      "mid": 4.2559
+    },
+    {
+      "no": "195/A/NBP/2025",
+      "effectiveDate": "2025-10-08",
+      "mid": 4.2533
+    },
+    {
+      "no": "196/A/NBP/2025",
+      "effectiveDate": "2025-10-09",
+      "mid": 4.2569
+    },
+    {
+      "no": "197/A/NBP/2025",
+      "effectiveDate": "2025-10-10",
+      "mid": 4.2583
+    },
+    {
+      "no": "198/A/NBP/2025",
+      "effectiveDate": "2025-10-13",
+      "mid": 4.2592
+    },
+    {
+      "no": "199/A/NBP/2025",
+      "effectiveDate": "2025-10-14",
+      "mid": 4.2645
+    },
+    {
+      "no": "200/A/NBP/2025",
+      "effectiveDate": "2025-10-15",
+      "mid": 4.2556
+    },
+    {
+      "no": "201/A/NBP/2025",
+      "effectiveDate": "2025-10-16",
+      "mid": 4.2517
+    },
+    {
+      "no": "202/A/NBP/2025",
+      "effectiveDate": "2025-10-17",
+      "mid": 4.2565
+    },
+    {
+      "no": "203/A/NBP/2025",
+      "effectiveDate": "2025-10-20",
+      "mid": 4.2396
+    },
+    {
+      "no": "204/A/NBP/2025",
+      "effectiveDate": "2025-10-21",
+      "mid": 4.2392
+    },
+    {
+      "no": "205/A/NBP/2025",
+      "effectiveDate": "2025-10-22",
+      "mid": 4.2438
+    },
+    {
+      "no": "206/A/NBP/2025",
+      "effectiveDate": "2025-10-23",
+      "mid": 4.2347
+    },
+    {
+      "no": "207/A/NBP/2025",
+      "effectiveDate": "2025-10-24",
+      "mid": 4.2353
+    },
+    {
+      "no": "208/A/NBP/2025",
+      "effectiveDate": "2025-10-27",
+      "mid": 4.2353
+    },
+    {
+      "no": "209/A/NBP/2025",
+      "effectiveDate": "2025-10-28",
+      "mid": 4.2345
+    },
+    {
+      "no": "210/A/NBP/2025",
+      "effectiveDate": "2025-10-29",
+      "mid": 4.2374
+    },
+    {
+      "no": "211/A/NBP/2025",
+      "effectiveDate": "2025-10-30",
+      "mid": 4.2425
+    },
+    {
+      "no": "212/A/NBP/2025",
+      "effectiveDate": "2025-10-31",
+      "mid": 4.2543
+    },
+    {
+      "no": "213/A/NBP/2025",
+      "effectiveDate": "2025-11-03",
+      "mid": 4.2527
+    },
+    {
+      "no": "214/A/NBP/2025",
+      "effectiveDate": "2025-11-04",
+      "mid": 4.2575
+    },
+    {
+      "no": "215/A/NBP/2025",
+      "effectiveDate": "2025-11-05",
+      "mid": 4.2597
+    },
+    {
+      "no": "216/A/NBP/2025",
+      "effectiveDate": "2025-11-06",
+      "mid": 4.2566
+    },
+    {
+      "no": "217/A/NBP/2025",
+      "effectiveDate": "2025-11-07",
+      "mid": 4.2483
+    },
+    {
+      "no": "218/A/NBP/2025",
+      "effectiveDate": "2025-11-10",
+      "mid": 4.2351
+    },
+    {
+      "no": "219/A/NBP/2025",
+      "effectiveDate": "2025-11-12",
+      "mid": 4.2312
+    },
+    {
+      "no": "220/A/NBP/2025",
+      "effectiveDate": "2025-11-13",
+      "mid": 4.2304
+    },
+    {
+      "no": "221/A/NBP/2025",
+      "effectiveDate": "2025-11-14",
+      "mid": 4.2274
+    },
+    {
+      "no": "222/A/NBP/2025",
+      "effectiveDate": "2025-11-17",
+      "mid": 4.2231
+    },
+    {
+      "no": "223/A/NBP/2025",
+      "effectiveDate": "2025-11-18",
+      "mid": 4.2331
+    },
+    {
+      "no": "224/A/NBP/2025",
+      "effectiveDate": "2025-11-19",
+      "mid": 4.2424
+    },
+    {
+      "no": "225/A/NBP/2025",
+      "effectiveDate": "2025-11-20",
+      "mid": 4.2289
+    },
+    {
+      "no": "226/A/NBP/2025",
+      "effectiveDate": "2025-11-21",
+      "mid": 4.2489
+    },
+    {
+      "no": "227/A/NBP/2025",
+      "effectiveDate": "2025-11-24",
+      "mid": 4.2345
+    },
+    {
+      "no": "228/A/NBP/2025",
+      "effectiveDate": "2025-11-25",
+      "mid": 4.2301
+    },
+    {
+      "no": "229/A/NBP/2025",
+      "effectiveDate": "2025-11-26",
+      "mid": 4.233
+    },
+    {
+      "no": "230/A/NBP/2025",
+      "effectiveDate": "2025-11-27",
+      "mid": 4.227
+    },
+    {
+      "no": "231/A/NBP/2025",
+      "effectiveDate": "2025-11-28",
+      "mid": 4.2369
+    }
+  ]
+}

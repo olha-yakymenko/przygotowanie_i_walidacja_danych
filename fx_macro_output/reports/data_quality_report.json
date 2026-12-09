@@ -1,0 +1,460 @@
+[
+  {
+    "dataset": "NBP_raw",
+    "rows": 6060,
+    "columns": 3,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_percent_all_cells": 0.0,
+    "columns_detail": {
+      "date": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 1515
+      },
+      "currency": {
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 4
+      },
+      "rate": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 5040
+      }
+    }
+  },
+  {
+    "dataset": "ECB_raw",
+    "rows": 2192,
+    "columns": 2,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_percent_all_cells": 0.0,
+    "columns_detail": {
+      "date": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 2192
+      },
+      "ecb_rate": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 18
+      }
+    }
+  },
+  {
+    "dataset": "Eurostat_raw",
+    "rows": 144,
+    "columns": 3,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_percent_all_cells": 0.0,
+    "columns_detail": {
+      "month": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "geo": {
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 2
+      },
+      "hicp_yoy": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 81
+      }
+    }
+  },
+  {
+    "dataset": "NBP_clean",
+    "rows": 6060,
+    "columns": 3,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_percent_all_cells": 0.0,
+    "columns_detail": {
+      "date": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 1515
+      },
+      "currency": {
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 4
+      },
+      "rate": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 5040
+      }
+    }
+  },
+  {
+    "dataset": "ECB_clean",
+    "rows": 2192,
+    "columns": 2,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_percent_all_cells": 0.0,
+    "columns_detail": {
+      "date": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 2192
+      },
+      "ecb_rate": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 18
+      }
+    }
+  },
+  {
+    "dataset": "Eurostat_clean",
+    "rows": 144,
+    "columns": 3,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_percent_all_cells": 0.0,
+    "columns_detail": {
+      "month": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "geo": {
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 2
+      },
+      "hicp_yoy": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 81
+      }
+    }
+  },
+  {
+    "dataset": "daily_dataset",
+    "rows": 1515,
+    "columns": 22,
+    "duplicate_rows": 0,
+    "missing_cells": 228,
+    "missing_percent_all_cells": 0.684,
+    "columns_detail": {
+      "date": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 1515
+      },
+      "CHF": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 1344
+      },
+      "EUR": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 1309
+      },
+      "GBP": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 1368
+      },
+      "USD": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 1405
+      },
+      "ecb_rate": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 18
+      },
+      "eur_daily_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1509
+      },
+      "eur_log_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1509
+      },
+      "eur_volatility_20d": {
+        "dtype": "float64",
+        "missing_count": 15,
+        "missing_percent": 0.99,
+        "unique_values": 1500
+      },
+      "eur_volatility_60d": {
+        "dtype": "float64",
+        "missing_count": 40,
+        "missing_percent": 2.64,
+        "unique_values": 1475
+      },
+      "usd_daily_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1512
+      },
+      "usd_log_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1512
+      },
+      "usd_volatility_20d": {
+        "dtype": "float64",
+        "missing_count": 15,
+        "missing_percent": 0.99,
+        "unique_values": 1500
+      },
+      "usd_volatility_60d": {
+        "dtype": "float64",
+        "missing_count": 40,
+        "missing_percent": 2.64,
+        "unique_values": 1475
+      },
+      "chf_daily_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1507
+      },
+      "chf_log_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1507
+      },
+      "chf_volatility_20d": {
+        "dtype": "float64",
+        "missing_count": 15,
+        "missing_percent": 0.99,
+        "unique_values": 1500
+      },
+      "chf_volatility_60d": {
+        "dtype": "float64",
+        "missing_count": 40,
+        "missing_percent": 2.64,
+        "unique_values": 1475
+      },
+      "gbp_daily_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1514
+      },
+      "gbp_log_return_pct": {
+        "dtype": "float64",
+        "missing_count": 1,
+        "missing_percent": 0.066,
+        "unique_values": 1514
+      },
+      "gbp_volatility_20d": {
+        "dtype": "float64",
+        "missing_count": 15,
+        "missing_percent": 0.99,
+        "unique_values": 1500
+      },
+      "gbp_volatility_60d": {
+        "dtype": "float64",
+        "missing_count": 40,
+        "missing_percent": 2.64,
+        "unique_values": 1475
+      }
+    }
+  },
+  {
+    "dataset": "monthly_dataset",
+    "rows": 72,
+    "columns": 25,
+    "duplicate_rows": 0,
+    "missing_cells": 0,
+    "missing_percent_all_cells": 0.0,
+    "columns_detail": {
+      "month": {
+        "dtype": "datetime64[ns]",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_avg_chf": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_avg_eur": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_avg_gbp": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_avg_usd": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_min_chf": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 71
+      },
+      "monthly_min_eur": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_min_gbp": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_min_usd": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_max_chf": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_max_eur": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_max_gbp": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 71
+      },
+      "monthly_max_usd": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "monthly_range_chf": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 70
+      },
+      "monthly_range_eur": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 71
+      },
+      "monthly_range_gbp": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 69
+      },
+      "monthly_range_usd": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 72
+      },
+      "observations_chf": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 5
+      },
+      "observations_eur": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 5
+      },
+      "observations_gbp": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 5
+      },
+      "observations_usd": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 5
+      },
+      "ecb_rate_monthly_avg": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 29
+      },
+      "inflation_ea20_yoy_pct": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 46
+      },
+      "inflation_pl_yoy_pct": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 48
+      },
+      "inflation_diff_pl_minus_ea_pp": {
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "unique_values": 57
+      }
+    }
+  }
+]

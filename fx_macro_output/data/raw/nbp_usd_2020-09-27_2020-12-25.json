@@ -1,0 +1,322 @@
+{
+  "table": "A",
+  "currency": "dolar amerykański",
+  "code": "USD",
+  "rates": [
+    {
+      "no": "189/A/NBP/2020",
+      "effectiveDate": "2020-09-28",
+      "mid": 3.9083
+    },
+    {
+      "no": "190/A/NBP/2020",
+      "effectiveDate": "2020-09-29",
+      "mid": 3.9228
+    },
+    {
+      "no": "191/A/NBP/2020",
+      "effectiveDate": "2020-09-30",
+      "mid": 3.8658
+    },
+    {
+      "no": "192/A/NBP/2020",
+      "effectiveDate": "2020-10-01",
+      "mid": 3.8513
+    },
+    {
+      "no": "193/A/NBP/2020",
+      "effectiveDate": "2020-10-02",
+      "mid": 3.8366
+    },
+    {
+      "no": "194/A/NBP/2020",
+      "effectiveDate": "2020-10-05",
+      "mid": 3.8252
+    },
+    {
+      "no": "195/A/NBP/2020",
+      "effectiveDate": "2020-10-06",
+      "mid": 3.818
+    },
+    {
+      "no": "196/A/NBP/2020",
+      "effectiveDate": "2020-10-07",
+      "mid": 3.8126
+    },
+    {
+      "no": "197/A/NBP/2020",
+      "effectiveDate": "2020-10-08",
+      "mid": 3.8175
+    },
+    {
+      "no": "198/A/NBP/2020",
+      "effectiveDate": "2020-10-09",
+      "mid": 3.7913
+    },
+    {
+      "no": "199/A/NBP/2020",
+      "effectiveDate": "2020-10-12",
+      "mid": 3.7927
+    },
+    {
+      "no": "200/A/NBP/2020",
+      "effectiveDate": "2020-10-13",
+      "mid": 3.7932
+    },
+    {
+      "no": "201/A/NBP/2020",
+      "effectiveDate": "2020-10-14",
+      "mid": 3.8301
+    },
+    {
+      "no": "202/A/NBP/2020",
+      "effectiveDate": "2020-10-15",
+      "mid": 3.8904
+    },
+    {
+      "no": "203/A/NBP/2020",
+      "effectiveDate": "2020-10-16",
+      "mid": 3.8976
+    },
+    {
+      "no": "204/A/NBP/2020",
+      "effectiveDate": "2020-10-19",
+      "mid": 3.8761
+    },
+    {
+      "no": "205/A/NBP/2020",
+      "effectiveDate": "2020-10-20",
+      "mid": 3.8926
+    },
+    {
+      "no": "206/A/NBP/2020",
+      "effectiveDate": "2020-10-21",
+      "mid": 3.8706
+    },
+    {
+      "no": "207/A/NBP/2020",
+      "effectiveDate": "2020-10-22",
+      "mid": 3.8734
+    },
+    {
+      "no": "208/A/NBP/2020",
+      "effectiveDate": "2020-10-23",
+      "mid": 3.8665
+    },
+    {
+      "no": "209/A/NBP/2020",
+      "effectiveDate": "2020-10-26",
+      "mid": 3.8759
+    },
+    {
+      "no": "210/A/NBP/2020",
+      "effectiveDate": "2020-10-27",
+      "mid": 3.886
+    },
+    {
+      "no": "211/A/NBP/2020",
+      "effectiveDate": "2020-10-28",
+      "mid": 3.9313
+    },
+    {
+      "no": "212/A/NBP/2020",
+      "effectiveDate": "2020-10-29",
+      "mid": 3.9505
+    },
+    {
+      "no": "213/A/NBP/2020",
+      "effectiveDate": "2020-10-30",
+      "mid": 3.9563
+    },
+    {
+      "no": "214/A/NBP/2020",
+      "effectiveDate": "2020-11-02",
+      "mid": 3.9557
+    },
+    {
+      "no": "215/A/NBP/2020",
+      "effectiveDate": "2020-11-03",
+      "mid": 3.9069
+    },
+    {
+      "no": "216/A/NBP/2020",
+      "effectiveDate": "2020-11-04",
+      "mid": 3.8996
+    },
+    {
+      "no": "217/A/NBP/2020",
+      "effectiveDate": "2020-11-05",
+      "mid": 3.8353
+    },
+    {
+      "no": "218/A/NBP/2020",
+      "effectiveDate": "2020-11-06",
+      "mid": 3.8194
+    },
+    {
+      "no": "219/A/NBP/2020",
+      "effectiveDate": "2020-11-09",
+      "mid": 3.7787
+    },
+    {
+      "no": "220/A/NBP/2020",
+      "effectiveDate": "2020-11-10",
+      "mid": 3.8168
+    },
+    {
+      "no": "221/A/NBP/2020",
+      "effectiveDate": "2020-11-12",
+      "mid": 3.7995
+    },
+    {
+      "no": "222/A/NBP/2020",
+      "effectiveDate": "2020-11-13",
+      "mid": 3.8015
+    },
+    {
+      "no": "223/A/NBP/2020",
+      "effectiveDate": "2020-11-16",
+      "mid": 3.7782
+    },
+    {
+      "no": "224/A/NBP/2020",
+      "effectiveDate": "2020-11-17",
+      "mid": 3.7877
+    },
+    {
+      "no": "225/A/NBP/2020",
+      "effectiveDate": "2020-11-18",
+      "mid": 3.7621
+    },
+    {
+      "no": "226/A/NBP/2020",
+      "effectiveDate": "2020-11-19",
+      "mid": 3.7872
+    },
+    {
+      "no": "227/A/NBP/2020",
+      "effectiveDate": "2020-11-20",
+      "mid": 3.7677
+    },
+    {
+      "no": "228/A/NBP/2020",
+      "effectiveDate": "2020-11-23",
+      "mid": 3.7616
+    },
+    {
+      "no": "229/A/NBP/2020",
+      "effectiveDate": "2020-11-24",
+      "mid": 3.7625
+    },
+    {
+      "no": "230/A/NBP/2020",
+      "effectiveDate": "2020-11-25",
+      "mid": 3.7556
+    },
+    {
+      "no": "231/A/NBP/2020",
+      "effectiveDate": "2020-11-26",
+      "mid": 3.7586
+    },
+    {
+      "no": "232/A/NBP/2020",
+      "effectiveDate": "2020-11-27",
+      "mid": 3.7614
+    },
+    {
+      "no": "233/A/NBP/2020",
+      "effectiveDate": "2020-11-30",
+      "mid": 3.7364
+    },
+    {
+      "no": "234/A/NBP/2020",
+      "effectiveDate": "2020-12-01",
+      "mid": 3.7367
+    },
+    {
+      "no": "235/A/NBP/2020",
+      "effectiveDate": "2020-12-02",
+      "mid": 3.7038
+    },
+    {
+      "no": "236/A/NBP/2020",
+      "effectiveDate": "2020-12-03",
+      "mid": 3.6981
+    },
+    {
+      "no": "237/A/NBP/2020",
+      "effectiveDate": "2020-12-04",
+      "mid": 3.6765
+    },
+    {
+      "no": "238/A/NBP/2020",
+      "effectiveDate": "2020-12-07",
+      "mid": 3.7001
+    },
+    {
+      "no": "239/A/NBP/2020",
+      "effectiveDate": "2020-12-08",
+      "mid": 3.6914
+    },
+    {
+      "no": "240/A/NBP/2020",
+      "effectiveDate": "2020-12-09",
+      "mid": 3.6657
+    },
+    {
+      "no": "241/A/NBP/2020",
+      "effectiveDate": "2020-12-10",
+      "mid": 3.6574
+    },
+    {
+      "no": "242/A/NBP/2020",
+      "effectiveDate": "2020-12-11",
+      "mid": 3.663
+    },
+    {
+      "no": "243/A/NBP/2020",
+      "effectiveDate": "2020-12-14",
+      "mid": 3.6548
+    },
+    {
+      "no": "244/A/NBP/2020",
+      "effectiveDate": "2020-12-15",
+      "mid": 3.6554
+    },
+    {
+      "no": "245/A/NBP/2020",
+      "effectiveDate": "2020-12-16",
+      "mid": 3.6334
+    },
+    {
+      "no": "246/A/NBP/2020",
+      "effectiveDate": "2020-12-17",
+      "mid": 3.6254
+    },
+    {
+      "no": "247/A/NBP/2020",
+      "effectiveDate": "2020-12-18",
+      "mid": 3.6322
+    },
+    {
+      "no": "248/A/NBP/2020",
+      "effectiveDate": "2020-12-21",
+      "mid": 3.7082
+    },
+    {
+      "no": "249/A/NBP/2020",
+      "effectiveDate": "2020-12-22",
+      "mid": 3.6921
+    },
+    {
+      "no": "250/A/NBP/2020",
+      "effectiveDate": "2020-12-23",
+      "mid": 3.6919
+    },
+    {
+      "no": "251/A/NBP/2020",
+      "effectiveDate": "2020-12-24",
+      "mid": 3.6981
+    }
+  ]
+}
