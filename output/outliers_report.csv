@@ -1,0 +1,2 @@
+price <= 0,price > 50 mln,squaremeters < 10,squaremeters > 500,rooms < 1,rooms > 20,buildyear < 1800,buildyear > current year,floor < 0,floor > floorcount,price_per_sqm_IQR
+0,0,0,0,0,0,0,0,0,0,1056

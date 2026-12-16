@@ -1,0 +1,49 @@
+Kod,unit_name,city,year,avg_salary,unemployment_rate,population
+461000,Powiat m. Bydgoszcz,bydgoszcz,2020,5252.17,3.6,339068
+461000,Powiat m. Bydgoszcz,bydgoszcz,2021,5848.22,2.5,334026
+461000,Powiat m. Bydgoszcz,bydgoszcz,2022,6435.59,2.3,330038
+461000,Powiat m. Bydgoszcz,bydgoszcz,2023,7478.19,2.2,326434
+461000,Powiat m. Bydgoszcz,bydgoszcz,2024,8448.23,2.3,324043
+461000,Powiat m. Bydgoszcz,bydgoszcz,2025,9207.5,2.5,321100
+2261000,Powiat m. Gdańsk,gdansk,2020,6490.53,3.5,486542
+2261000,Powiat m. Gdańsk,gdansk,2021,7084.42,2.9,486271
+2261000,Powiat m. Gdańsk,gdansk,2022,7876.68,2.3,486345
+2261000,Powiat m. Gdańsk,gdansk,2023,8915.97,2.4,487371
+2261000,Powiat m. Gdańsk,gdansk,2024,10107.32,2.5,488651
+2261000,Powiat m. Gdańsk,gdansk,2025,10955.78,3.0,489328
+2469000,Powiat m. Katowice,katowice,2020,6525.94,1.7,286369
+2469000,Powiat m. Katowice,katowice,2021,6924.74,1.8,282755
+2469000,Powiat m. Katowice,katowice,2022,8017.49,1.5,280190
+2469000,Powiat m. Katowice,katowice,2023,9105.52,1.0,279190
+2469000,Powiat m. Katowice,katowice,2024,10051.54,1.0,278885
+2469000,Powiat m. Katowice,katowice,2025,10794.26,1.5,277415
+1261000,Powiat m. Kraków,krakow,2020,6482.24,3.1,800531
+1261000,Powiat m. Kraków,krakow,2021,7203.41,2.8,802583
+1261000,Powiat m. Kraków,krakow,2022,8157.43,2.3,803282
+1261000,Powiat m. Kraków,krakow,2023,9223.73,1.9,806201
+1261000,Powiat m. Kraków,krakow,2024,10455.44,2.0,809168
+1261000,Powiat m. Kraków,krakow,2025,11404.02,2.5,816614
+663000,Powiat m. Lublin,lublin,2020,5412.39,5.6,335114
+663000,Powiat m. Lublin,lublin,2021,5833.53,5.2,332852
+663000,Powiat m. Lublin,lublin,2022,6402.56,5.1,331243
+663000,Powiat m. Lublin,lublin,2023,7443.57,4.2,329565
+663000,Powiat m. Lublin,lublin,2024,8507.48,4.0,328305
+663000,Powiat m. Lublin,lublin,2025,9274.53,4.5,326685
+3064000,Powiat m. Poznań,poznan,2020,6104.97,2.0,547777
+3064000,Powiat m. Poznań,poznan,2021,6662.69,1.6,545073
+3064000,Powiat m. Poznań,poznan,2022,7362.74,1.0,541316
+3064000,Powiat m. Poznań,poznan,2023,8303.38,1.0,538439
+3064000,Powiat m. Poznań,poznan,2024,9495.07,1.0,536151
+3064000,Powiat m. Poznań,poznan,2025,10284.81,1.4,534239
+3262000,Powiat m. Szczecin,szczecin,2020,5695.84,3.9,397289
+3262000,Powiat m. Szczecin,szczecin,2021,6244.67,3.3,394482
+3262000,Powiat m. Szczecin,szczecin,2022,6943.84,3.1,391566
+3262000,Powiat m. Szczecin,szczecin,2023,7933.31,3.6,389066
+3262000,Powiat m. Szczecin,szczecin,2024,9044.66,3.3,386706
+3262000,Powiat m. Szczecin,szczecin,2025,9892.82,3.9,383786
+1465000,Powiat m. st. Warszawa,warszawa,2020,7147.46,1.8,1861774
+1465000,Powiat m. st. Warszawa,warszawa,2021,7687.58,1.7,1863056
+1465000,Powiat m. st. Warszawa,warszawa,2022,8540.11,1.5,1861975
+1465000,Powiat m. st. Warszawa,warszawa,2023,9625.74,1.3,1861599
+1465000,Powiat m. st. Warszawa,warszawa,2024,10714.99,1.4,1863845
+1465000,Powiat m. st. Warszawa,warszawa,2025,11677.57,1.5,1866729
